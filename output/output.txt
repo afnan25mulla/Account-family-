@@ -1,0 +1,29 @@
+--------------- ACCOUNT DETAILS ---------------
+AccNo  Holder    Type          Balance   Interest
+101    Ravi      Savings      10000.00     400.00
+102    Anita     Current       5000.00       0.00
+103    John      Fixed        50000.00    3500.00
+
+Savings account of Ravi
+Deposit amount: 2000
+Deposited. New balance: 12000.00
+Withdraw amount: 3000
+Withdrawn. New balance: 9000.00
+
+Current account of Anita
+Deposit amount: 1000
+Deposited. New balance: 6000.00
+Withdraw amount: 8000
+Withdrawn. New balance: -2000.00
+
+Fixed account of John
+Deposit amount: 5000
+Deposited. New balance: 55000.00
+Withdraw amount: 1000
+Withdrawal not allowed.
+
+--------------- UPDATED DETAILS ---------------
+AccNo  Holder    Type          Balance   Interest
+101    Ravi      Savings       9000.00     360.00
+102    Anita     Current      -2000.00       0.00
+103    John      Fixed        55000.00    3850.00
